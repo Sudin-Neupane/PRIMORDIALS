@@ -1,0 +1,88 @@
+================================================================================
+CivicFlow — DEMO TERMS, PRIVACY, COMMUNITY GUIDELINES & ATTRIBUTION
+================================================================================
+STATUS: PLACEHOLDER / DEMO TEXT ONLY. NOT BINDING LEGAL LANGUAGE.
+These documents must be reviewed and approved by qualified legal counsel before
+any production use. They exist so the demo has complete, honest copy — nothing
+here constitutes a contract or an offer.
+
+--------------------------------------------------------------------------------
+1. TERMS OF SERVICE (DEMO)
+--------------------------------------------------------------------------------
+1.1 CivicFlow ("the Platform") is a demo civic-technology platform connecting
+    citizens, community moderators and government officials in Nepal. All data
+    shown in the demo is seeded sample content; no report, profile, photo or
+    metric describes a real incident, person or place, and AI-generated imagery
+    is watermarked "Demo asset".
+1.2 You agree to use the Platform lawfully, to provide truthful information, and
+    not to post anonymous reports, spam, manipulated media, personal phone
+    numbers, identity documents, or precise sensitive residential locations.
+1.3 Reports may be rejected for fabrication, duplicate abuse, manipulated
+    evidence or coordinated false engagement. Badge points and NCRS credit are
+    reversed in those cases.
+1.4 CivicFlow does not guarantee response, resolution, or the accuracy of
+    AI-generated classifications. Official priorities always override community
+    engagement signals. Urgent community reactions never automatically declare
+    an emergency.
+1.5 The Platform is provided "as is" for demonstration purposes. Final Terms of
+    Service must be approved by legal counsel.
+
+--------------------------------------------------------------------------------
+2. PRIVACY POLICY (DEMO)
+--------------------------------------------------------------------------------
+2.1 We collect only what is needed to operate the demo: account credentials,
+    report content, map coordinates, uploaded evidence and reaction activity.
+2.2 Location privacy: public maps show exact coordinates only for public places
+    where precision is necessary. Reports near homes, shelters, health cases,
+    minors or vulnerable people are rounded/shifted on the public map; officials
+    retain protected access to precise coordinates.
+2.3 Identity verification: Nagrikta/government-ID files are encrypted,
+    access-limited and deleted per the approved retention policy. In this demo
+    build, ID files are not stored — the upload is a UI scaffold.
+2.4 Medical, blood, donor, legal and casualty-related requests always require
+    manual human confirmation. No public display of personal phone numbers or
+    identity documents.
+2.5 We do not sell personal data. Final Privacy Policy must be approved by
+    legal counsel and published at /about#privacy.
+
+--------------------------------------------------------------------------------
+3. COMMUNITY GUIDELINES (DEMO)
+--------------------------------------------------------------------------------
+3.1 Be factual and respectful. Report public issues with clear evidence.
+3.2 No anonymous posting for reports, reactions or official updates.
+3.3 No general-purpose peer-to-peer chat; use the guided assistant or official
+    contact channels.
+3.4 No unsourced or AI-invented news. News items show publisher/source,
+    timestamp and a link to the original.
+3.5 No vanity-only likes: use civic actions — Support, Urgent, Agree, Disagree,
+    Save, Track, Verify.
+3.6 Duplicate reports are merged into a master issue thread while preserving
+    independent reporters and evidence.
+3.7 Badge points and NCRS are earned through verified quality, not raw posting
+    volume, and are reversible on rejection.
+
+--------------------------------------------------------------------------------
+4. MAP & NEWS ATTRIBUTION
+--------------------------------------------------------------------------------
+4.1 Maps: © OpenStreetMap contributors — https://www.openstreetmap.org/copyright
+4.2 Tiles: © CARTO — Voyager basemap — https://carto.com/attributions
+    The attribution string is configuration, not a secret, and must remain
+    visible on every map view (Leaflet attribution control).
+4.3 News seeds (demo): The Kathmandu Post (28 Jul 2026; 23 Jul 2026),
+    OnlineKhabar English (26 Jul 2026; 15 Jul 2026; 3 Jul 2026). Impact story
+    seeds: Nepal News (12 Jul 2026; 26 Jun 2026; 13 Jul 2026). See
+    handoff/news_sources.md. Only short normalized summaries are stored and
+    linked back to the original publisher — full articles are never copied.
+
+--------------------------------------------------------------------------------
+5. DEMO DATA & IMAGERY NOTICE
+--------------------------------------------------------------------------------
+5.1 All photos in the demo are AI-generated or procedural placeholders and are
+    watermarked "Demo asset". They do not depict real places, hospitals,
+    people or incidents.
+5.2 Sample report IDs (e.g. CF-1042), names, phone numbers and addresses in
+    seeded data are fictitious.
+5.3 No real credentials, private ID data, personal phone numbers or unsafe
+    precise locations appear anywhere in this deliverable.
+
+END OF DEMO DOCUMENT.

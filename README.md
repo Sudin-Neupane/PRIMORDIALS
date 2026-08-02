@@ -324,5 +324,4 @@ Built with passion for civic innovation, transparency, and the future of Nepal.
 
 ## 📜 Motto
 
-> **"Together We Report. Together We Improve. Together We Build Nepal."** 🇳🇵git
-
+> **"Together We Report. Together We Improve. Together We Build Nepal."** 🇳🇵

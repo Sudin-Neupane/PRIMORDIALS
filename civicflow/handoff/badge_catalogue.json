@@ -1,0 +1,526 @@
+{
+  "schemaVersion": "1.0",
+  "product": "CivicFlow",
+  "note": "Citizen Honour Badges — 20 core badges (3 categories x 4 progressive levels) + 6 prestige awards + NCRS factors. Points are reversible on rejection (fabrication/duplicate abuse/manipulated evidence/coordinated false engagement).",
+  "levels": [
+    {
+      "id": "pahad",
+      "en": "Pahad",
+      "np": "पहाड",
+      "labelEn": "Beginner",
+      "labelNp": "सुरुवात",
+      "minPoints": 0,
+      "color": "#8D6E63"
+    },
+    {
+      "id": "himal",
+      "en": "Himal",
+      "np": "हिमाल",
+      "labelEn": "Active",
+      "labelNp": "सक्रिय",
+      "minPoints": 25,
+      "color": "#1976D2"
+    },
+    {
+      "id": "sagarmatha",
+      "en": "Sagarmatha",
+      "np": "सगरमाथा",
+      "labelEn": "Elite",
+      "labelNp": "उत्कृष्ट",
+      "minPoints": 75,
+      "color": "#F57F17"
+    },
+    {
+      "id": "rastriya-gaurav",
+      "en": "Rastriya Gaurav",
+      "np": "राष्ट्रिय गौरव",
+      "labelEn": "Iconic",
+      "labelNp": "प्रतिष्ठित",
+      "minPoints": 150,
+      "color": "#2E7D32"
+    }
+  ],
+  "categories": [
+    {
+      "id": "community",
+      "en": "Community & Leadership",
+      "np": "समुदाय र नेतृत्व"
+    },
+    {
+      "id": "integrity",
+      "en": "Integrity & Knowledge",
+      "np": "इमानदारी र ज्ञान"
+    },
+    {
+      "id": "sector",
+      "en": "Sector & Safety Watch",
+      "np": "क्षेत्र र सुरक्षा निगरानी"
+    }
+  ],
+  "coreBadges": [
+    {
+      "id": "nation-builder",
+      "category": "community",
+      "icon": "flag",
+      "nameEn": "Nation Builder",
+      "nameNp": "राष्ट्र निर्माता",
+      "purposeEn": "Outstanding long-term contribution to Nepal",
+      "purposeNp": "नेपालमा उत्कृष्ट दीर्घकालीन योगदान",
+      "points": {
+        "pahad": 10,
+        "himal": 30,
+        "sagarmatha": 80,
+        "rastriya-gaurav": 180
+      },
+      "accessibilityLabel": "Nation Builder badge"
+    },
+    {
+      "id": "peoples-voice",
+      "category": "community",
+      "icon": "megaphone",
+      "nameEn": "People's Voice",
+      "nameNp": "जनताको आवाज",
+      "purposeEn": "Constructive civic issues, feedback and advocacy",
+      "purposeNp": "रचनात्मक नागरिक मुद्दा, प्रतिक्रिया र वकालत",
+      "points": {
+        "pahad": 5,
+        "himal": 15,
+        "sagarmatha": 40,
+        "rastriya-gaurav": 100
+      },
+      "accessibilityLabel": "People's Voice badge"
+    },
+    {
+      "id": "community-leader",
+      "category": "community",
+      "icon": "users",
+      "nameEn": "Community Leader",
+      "nameNp": "सामुदायिक नेता",
+      "purposeEn": "Organising community initiatives and volunteers",
+      "purposeNp": "सामुदायिक पहल र स्वयंसेवक संगठन",
+      "points": {
+        "pahad": 8,
+        "himal": 24,
+        "sagarmatha": 60,
+        "rastriya-gaurav": 150
+      },
+      "accessibilityLabel": "Community Leader badge"
+    },
+    {
+      "id": "peace-ambassador",
+      "category": "community",
+      "icon": "dove",
+      "nameEn": "Peace Ambassador",
+      "nameNp": "शान्ति राजदूत",
+      "purposeEn": "Peace, harmony and social unity",
+      "purposeNp": "शान्ति, सद्भाव र सामाजिक एकता",
+      "points": {
+        "pahad": 6,
+        "himal": 18,
+        "sagarmatha": 48,
+        "rastriya-gaurav": 120
+      },
+      "accessibilityLabel": "Peace Ambassador badge"
+    },
+    {
+      "id": "ward-champion",
+      "category": "community",
+      "icon": "map-pin",
+      "nameEn": "Ward Champion",
+      "nameNp": "वडा च्याम्पियन",
+      "purposeEn": "High-impact activity within a local ward",
+      "purposeNp": "स्थानीय वडा भित्र उच्च प्रभावकारी गतिविधि",
+      "points": {
+        "pahad": 6,
+        "himal": 18,
+        "sagarmatha": 48,
+        "rastriya-gaurav": 120
+      },
+      "accessibilityLabel": "Ward Champion badge"
+    },
+    {
+      "id": "civic-mentor",
+      "category": "community",
+      "icon": "compass",
+      "nameEn": "Civic Mentor",
+      "nameNp": "नागरिक मार्गदर्शक",
+      "purposeEn": "Guidance and encouragement for new participants",
+      "purposeNp": "नयाँ सहभागीहरूको मार्गदर्शन र प्रोत्साहन",
+      "points": {
+        "pahad": 5,
+        "himal": 15,
+        "sagarmatha": 40,
+        "rastriya-gaurav": 100
+      },
+      "accessibilityLabel": "Civic Mentor badge"
+    },
+    {
+      "id": "peoples-choice",
+      "category": "community",
+      "icon": "award",
+      "nameEn": "People's Choice",
+      "nameNp": "जनताको रोजाइ",
+      "purposeEn": "Community-trusted and highly appreciated contribution",
+      "purposeNp": "समुदायद्वारा विश्वसनीय र उच्च प्रशंसित योगदान",
+      "points": {
+        "pahad": 7,
+        "himal": 20,
+        "sagarmatha": 50,
+        "rastriya-gaurav": 130
+      },
+      "accessibilityLabel": "People's Choice badge"
+    },
+    {
+      "id": "heritage-guardian",
+      "category": "community",
+      "icon": "temple",
+      "nameEn": "Heritage Guardian",
+      "nameNp": "सम्पदा संरक्षक",
+      "purposeEn": "Protection of cultural heritage and historic sites",
+      "purposeNp": "सांस्कृतिक सम्पदा र ऐतिहासिक स्थलहरूको संरक्षण",
+      "points": {
+        "pahad": 7,
+        "himal": 20,
+        "sagarmatha": 50,
+        "rastriya-gaurav": 130
+      },
+      "accessibilityLabel": "Heritage Guardian badge"
+    },
+    {
+      "id": "integrity-guardian",
+      "category": "integrity",
+      "icon": "shield",
+      "nameEn": "Integrity Guardian",
+      "nameNp": "इमानदारी संरक्षक",
+      "purposeEn": "Honesty, accountable reporting and integrity",
+      "purposeNp": "इमानदारी, जवाफदेही रिपोर्टिङ र सत्यनिष्ठा",
+      "points": {
+        "pahad": 10,
+        "himal": 30,
+        "sagarmatha": 80,
+        "rastriya-gaurav": 180
+      },
+      "accessibilityLabel": "Integrity Guardian badge"
+    },
+    {
+      "id": "transparency-champion",
+      "category": "integrity",
+      "icon": "eye",
+      "nameEn": "Transparency Champion",
+      "nameNp": "पारदर्शिता च्याम्पियन",
+      "purposeEn": "Open government and public accountability",
+      "purposeNp": "खुला सरकार र सार्वजनिक जवाफदेहिता",
+      "points": {
+        "pahad": 7,
+        "himal": 20,
+        "sagarmatha": 50,
+        "rastriya-gaurav": 130
+      },
+      "accessibilityLabel": "Transparency Champion badge"
+    },
+    {
+      "id": "data-contributor",
+      "category": "integrity",
+      "icon": "database",
+      "nameEn": "Data Contributor",
+      "nameNp": "तथ्याङ्क योगदानकर्ता",
+      "purposeEn": "Accurate, useful and high-quality civic information",
+      "purposeNp": "सटीक, उपयोगी र उच्च गुणस्तरको नागरिक जानकारी",
+      "points": {
+        "pahad": 5,
+        "himal": 15,
+        "sagarmatha": 40,
+        "rastriya-gaurav": 100
+      },
+      "accessibilityLabel": "Data Contributor badge"
+    },
+    {
+      "id": "fact-verifier",
+      "category": "integrity",
+      "icon": "check",
+      "nameEn": "Fact Verifier",
+      "nameNp": "तथ्य प्रमाणक",
+      "purposeEn": "Verification of evidence, truth and accuracy",
+      "purposeNp": "प्रमाण, सत्य र शुद्धताको प्रमाणीकरण",
+      "points": {
+        "pahad": 6,
+        "himal": 18,
+        "sagarmatha": 48,
+        "rastriya-gaurav": 120
+      },
+      "accessibilityLabel": "Fact Verifier badge"
+    },
+    {
+      "id": "sustainable-citizen",
+      "category": "integrity",
+      "icon": "leaf",
+      "nameEn": "Sustainable Citizen",
+      "nameNp": "दिगो नागरिक",
+      "purposeEn": "Sustainable and eco-friendly civic action",
+      "purposeNp": "दिगो र वातावरणमैत्री नागरिक कार्य",
+      "points": {
+        "pahad": 5,
+        "himal": 15,
+        "sagarmatha": 40,
+        "rastriya-gaurav": 100
+      },
+      "accessibilityLabel": "Sustainable Citizen badge"
+    },
+    {
+      "id": "education-advocate",
+      "category": "integrity",
+      "icon": "book",
+      "nameEn": "Education Advocate",
+      "nameNp": "शिक्षा अभियन्ता",
+      "purposeEn": "Support for schools, libraries and learning",
+      "purposeNp": "विद्यालय, पुस्तकालय र सिकाइका लागि समर्थन",
+      "points": {
+        "pahad": 6,
+        "himal": 18,
+        "sagarmatha": 48,
+        "rastriya-gaurav": 120
+      },
+      "accessibilityLabel": "Education Advocate badge"
+    },
+    {
+      "id": "environment-protector",
+      "category": "sector",
+      "icon": "tree",
+      "nameEn": "Environment Protector",
+      "nameNp": "वातावरण संरक्षक",
+      "purposeEn": "Nature protection, tree planting and conservation",
+      "purposeNp": "प्रकृति संरक्षण, वृक्षारोपण र संरक्षण",
+      "points": {
+        "pahad": 7,
+        "himal": 20,
+        "sagarmatha": 50,
+        "rastriya-gaurav": 130
+      },
+      "accessibilityLabel": "Environment Protector badge"
+    },
+    {
+      "id": "water-guardian",
+      "category": "sector",
+      "icon": "droplet",
+      "nameEn": "Water Guardian",
+      "nameNp": "पानी संरक्षक",
+      "purposeEn": "Water resources, leaks, waste and supply monitoring",
+      "purposeNp": "जलस्रोत, चुहावट, फोहोर र आपूर्ति निगरानी",
+      "points": {
+        "pahad": 6,
+        "himal": 18,
+        "sagarmatha": 48,
+        "rastriya-gaurav": 120
+      },
+      "accessibilityLabel": "Water Guardian badge"
+    },
+    {
+      "id": "infrastructure-watch",
+      "category": "sector",
+      "icon": "road",
+      "nameEn": "Infrastructure Watch",
+      "nameNp": "पूर्वाधार निगरानी",
+      "purposeEn": "Damaged public infrastructure and hazard reporting",
+      "purposeNp": "क्षतिग्रस्त सार्वजनिक पूर्वाधार र जोखिम रिपोर्टिङ",
+      "points": {
+        "pahad": 6,
+        "himal": 18,
+        "sagarmatha": 48,
+        "rastriya-gaurav": 120
+      },
+      "accessibilityLabel": "Infrastructure Watch badge"
+    },
+    {
+      "id": "road-safety-champion",
+      "category": "sector",
+      "icon": "traffic",
+      "nameEn": "Road Safety Champion",
+      "nameNp": "सडक सुरक्षा च्याम्पियन",
+      "purposeEn": "Road safety awareness and responsible behaviour",
+      "purposeNp": "सडक सुरक्षा जागरूकता र जिम्मेवार व्यवहार",
+      "points": {
+        "pahad": 6,
+        "himal": 18,
+        "sagarmatha": 48,
+        "rastriya-gaurav": 120
+      },
+      "accessibilityLabel": "Road Safety Champion badge"
+    },
+    {
+      "id": "health-hero",
+      "category": "sector",
+      "icon": "cross",
+      "nameEn": "Health Hero",
+      "nameNp": "स्वास्थ्य नायक",
+      "purposeEn": "Health camps, blood donation and public wellness",
+      "purposeNp": "स्वास्थ्य शिविर, रक्तदान र सार्वजनिक कल्याण",
+      "points": {
+        "pahad": 8,
+        "himal": 24,
+        "sagarmatha": 60,
+        "rastriya-gaurav": 150
+      },
+      "accessibilityLabel": "Health Hero badge"
+    },
+    {
+      "id": "disaster-responder",
+      "category": "sector",
+      "icon": "bolt",
+      "nameEn": "Disaster Responder",
+      "nameNp": "विपद् उत्तरदाता",
+      "purposeEn": "Support during disasters and emergencies",
+      "purposeNp": "विपद् र आपतकालीन समयमा सहयोग",
+      "points": {
+        "pahad": 10,
+        "himal": 30,
+        "sagarmatha": 80,
+        "rastriya-gaurav": 180
+      },
+      "accessibilityLabel": "Disaster Responder badge"
+    }
+  ],
+  "prestigeBadges": [
+    {
+      "id": "sagarmatha-award",
+      "icon": "mountain",
+      "nameEn": "Sagarmatha Award",
+      "nameNp": "सगरमाथा पुरस्कार",
+      "purposeEn": "The highest recognition for sustained civic excellence",
+      "purposeNp": "निरन्तर नागरिक उत्कृष्टताको सर्वोच्च सम्मान",
+      "accessibilityLabel": "Sagarmatha Award prestige award"
+    },
+    {
+      "id": "rhino-guardian",
+      "icon": "rhino",
+      "nameEn": "One-Horned Rhino Guardian",
+      "nameNp": "एकसिंगे गैंडा संरक्षक",
+      "purposeEn": "Outstanding conservation work protecting Chitwan's rhinos",
+      "purposeNp": "चितवनका गैंडा संरक्षणमा उत्कृष्ट कार्य",
+      "accessibilityLabel": "One-Horned Rhino Guardian prestige award"
+    },
+    {
+      "id": "lali-gurans",
+      "icon": "flower",
+      "nameEn": "Lali Gurans Award",
+      "nameNp": "लाली गुराँस पुरस्कार",
+      "purposeEn": "Celebrating beautiful, selfless community action",
+      "purposeNp": "सुन्दर, निस्वार्थ सामुदायिक कार्यको सम्मान",
+      "accessibilityLabel": "Lali Gurans Award prestige award"
+    },
+    {
+      "id": "buddha-peace",
+      "icon": "lotus",
+      "nameEn": "Buddha Peace Medal",
+      "nameNp": "बुद्ध शान्ति पदक",
+      "purposeEn": "Promoting peace, dialogue and reconciliation",
+      "purposeNp": "शान्ति, संवाद र मेलमिलाप प्रवर्द्धन",
+      "accessibilityLabel": "Buddha Peace Medal prestige award"
+    },
+    {
+      "id": "heritage-icon",
+      "icon": "stupa",
+      "nameEn": "Heritage Icon",
+      "nameNp": "सम्पदा आइकन",
+      "purposeEn": "Preserving Nepal's living heritage for future generations",
+      "purposeNp": "आगामी पुस्ताका लागि नेपालको जीवित सम्पदा संरक्षण",
+      "accessibilityLabel": "Heritage Icon prestige award"
+    },
+    {
+      "id": "flag-bearer",
+      "icon": "flag-nepal",
+      "nameEn": "National Flag Bearer",
+      "nameNp": "राष्ट्रिय झण्डा वाहक",
+      "purposeEn": "Representing Nepal with pride on the national stage",
+      "purposeNp": "राष्ट्रिय मञ्चमा नेपाललाई गर्वसाथ प्रतिनिधित्व",
+      "accessibilityLabel": "National Flag Bearer prestige award"
+    }
+  ],
+  "ncrs": {
+    "factors": [
+      {
+        "id": "verified",
+        "en": "Verified Reports",
+        "np": "प्रमाणित रिपोर्टहरू",
+        "weight": 0.25
+      },
+      {
+        "id": "volunteer",
+        "en": "Volunteer Hours",
+        "np": "स्वयंसेवा घण्टा",
+        "weight": 0.15
+      },
+      {
+        "id": "endorsements",
+        "en": "Community Endorsements",
+        "np": "सामुदायिक समर्थन",
+        "weight": 0.15
+      },
+      {
+        "id": "accuracy",
+        "en": "Accuracy & Quality",
+        "np": "शुद्धता र गुणस्तर",
+        "weight": 0.2
+      },
+      {
+        "id": "resolution",
+        "en": "Issue-Resolution Impact",
+        "np": "समाधान प्रभाव",
+        "weight": 0.15
+      },
+      {
+        "id": "participation",
+        "en": "Participation",
+        "np": "सहभागिता",
+        "weight": 0.1
+      }
+    ],
+    "levels": [
+      {
+        "min": 0,
+        "en": "Beginner",
+        "np": "सुरुवात",
+        "color": "#8D6E63"
+      },
+      {
+        "min": 250,
+        "en": "Active",
+        "np": "सक्रिय",
+        "color": "#1976D2"
+      },
+      {
+        "min": 500,
+        "en": "Elite",
+        "np": "उत्कृष्ट",
+        "color": "#F57F17"
+      },
+      {
+        "min": 800,
+        "en": "Iconic",
+        "np": "प्रतिष्ठित",
+        "color": "#2E7D32"
+      }
+    ]
+  },
+  "reversibility": [
+    {
+      "id": "fabrication",
+      "en": "Fabricated report",
+      "np": "नक्कली रिपोर्ट"
+    },
+    {
+      "id": "duplicate-abuse",
+      "en": "Duplicate abuse",
+      "np": "दोहोरो दुरुपयोग"
+    },
+    {
+      "id": "manipulated-evidence",
+      "en": "Manipulated evidence",
+      "np": "हेरफेर गरिएको प्रमाण"
+    },
+    {
+      "id": "coordinated-false",
+      "en": "Coordinated false engagement",
+      "np": "संगठित झुटो संलग्नता"
+    }
+  ]
+}

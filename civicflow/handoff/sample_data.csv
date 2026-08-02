@@ -1,0 +1,104 @@
+# CivicFlow — sample_data.csv (generated from src/data/seed.js — keep in sync)
+# Sections: reports | news | impact_stories | profiles | badges | hospitals | emergency_contacts | blood_banks
+
+[reports]
+id,status,priority,category,district,municipality,ward,lat,lng,privacy,title_en,description_en,support,urgent,assigned_to,reported_at,resolved_at,ai_sector,ai_confidence,ai_status,images
+"CF-1042","in-progress","high","road","Kathmandu","Kathmandu Metropolitan City","11","27.7034","85.2843","exact","Large pothole at Kalanki Chowk damaging vehicles","A deep pothole (~1m wide) on the Kalanki–Sitapaila road near the chowk has damaged at least three motorbikes this week. It is at the bus stop area and is dangerous at night. Please repair before the monsoon worsens it.","214","58","KMC Roads & Bridges Division","2026-07-26T09:00:00.000Z","","road","0.93","auto","/assets/img/report-pothole.jpg"
+"CF-1041","under-review","medium","electricity","Kathmandu","Kathmandu Metropolitan City","14","27.6758","85.3309","exact","Streetlights out along Balkumari–Koteshwor stretch for 5 nights","All streetlights on the Balkumari to Koteshwor road have been off for five consecutive nights. Pedestrians, especially women and students, feel unsafe walking after dark.","96","71","","2026-07-30T09:00:00.000Z","","electricity","0.88","auto","/assets/img/report-streetlight.jpg"
+"CF-1040","new","high","water","Kathmandu","Kathmandu Metropolitan City","10","27.6894","85.3375","exact","Major water leak wasting supply on Baneshwor–Minbhawan road","A broken distribution pipe is gushing clean drinking water onto the road for over 24 hours. KUKL supply is already limited — this leak is wasting a huge volume and flooding the footpath.","41","33","","2026-07-31T09:00:00.000Z","","water","0.91","auto","/assets/img/report-waterleak.jpg"
+"CF-1038","in-progress","medium","sanitation","Kaski","Pokhara Metropolitan City","6","28.2096","83.9856","exact","Blocked open drain on Lakeside–Baidam road overflowing onto street","The open drain near the Baidam temple is fully blocked with solid waste. During the last rain it overflowed across the walking path. Smell is strong and mosquitoes are increasing.","150","44","Pokhara Metro Sanitation Unit","2026-07-24T09:00:00.000Z","","sanitation","0.86","auto","/assets/img/report-drain.jpg"
+"CF-1036","new","medium","environment","Kathmandu","Kathmandu Metropolitan City","22","27.7522","85.3239","exact","Landfill overflow near Sisdole affecting nearby settlements","The Sisdole landfill site is overflowing with unmanaged waste. Residents report smell and stray animals. Municipal dumping schedules need review.","18","9","","2026-08-01T09:00:00.000Z","","environment","0.74","pending","/assets/img/report-landfill.jpg"
+"CF-1034","resolved","medium","road","Kathmandu","Kathmandu Metropolitan City","7","27.736","85.3852","exact","Broken footbridge plank near Jorpati school","A wooden plank on the footbridge used by school children is broken, creating a fall risk. Requesting urgent repair before school hours.","88","62","KMC Ward 7 Office","2026-07-11T09:00:00.000Z","2026-07-22T09:00:00.000Z","road","0.9","auto","/assets/img/report-school.jpg"
+"CF-1031","rejected","low","others","Kaski","Pokhara Metropolitan City","6","28.2096","83.9856","rounded","Complaint about neighbourhood parking (personal dispute)","Neighbours park in front of my house and I cannot get out in the morning. (Personal dispute — rejected per guidelines.)","2","1","","2026-07-20T09:00:00.000Z","","others","0.42","manual",""
+"CF-1029","in-progress","high","others","Kathmandu","Kathmandu Metropolitan City","7","27.7365","85.3855","rounded","Health post short of essential medicines in Jorpati ward 7","The ward health post has run out of paracetamol, ORS and basic antibiotics for 3 days. Elderly residents cannot reach the big hospitals. Please restock.","77","88","Health Office Kathmandu","2026-07-28T09:00:00.000Z","","health","0.8","pending","/assets/img/report-healthpost.jpg"
+"CF-1026","resolved","medium","environment","Kathmandu","Kirtipur Municipality","12","27.6483","85.2878","exact","Illegal waste dumping on Taudaha lake shore","Construction debris and household waste are being dumped on the Taudaha lake shore near the wetland. This threatens migratory birds and water quality.","120","40","Kirtipur Municipality Environment Unit","2026-07-02T09:00:00.000Z","2026-07-18T09:00:00.000Z","environment","0.89","auto","/assets/img/report-landfill.jpg"
+"CF-1021","resolved","high","road","Jhapa","Birtamod Municipality","3","26.6294","87.9903","exact","Flooded culvert blocking Birtamod–Charali road","The culvert at Birtamod–Charali is blocked by silt and plastic, flooding the road during rain. Traffic is diverted and locals cannot cross safely.","94","52","Birtamod Infrastructure Division","2026-06-24T09:00:00.000Z","2026-07-10T09:00:00.000Z","road","0.92","auto","/assets/img/report-highway-flood.jpg"
+"CF-1018","under-review","medium","others","Kaski","Pokhara Metropolitan City","6","28.2102","83.9861","rounded","Agriculture: irrigation channel leaking near Lakeside farm plots","The community irrigation channel feeding vegetable plots has a leak and farmers are losing water. (Agriculture — absorbed into Others category in v1.)","33","12","","2026-07-29T09:00:00.000Z","","agriculture","0.62","pending","/assets/img/report-waterleak.jpg"
+"CF-1014","in-progress","high","road","Sindhupalchok","Bhotekoshi Rural Municipality","2","27.9115","85.9315","exact","Landslide debris on Tatopani border trade route","Following recent landslides, debris and boulders partially block the Tatopani approach road used for Nepal–China trade. Truck movement is slow and risky.","66","80","DoS Road Division Sindhupalchok","2026-07-27T09:00:00.000Z","","road","0.95","auto","/assets/img/report-highway-flood.jpg"
+"CF-1009","resolved","high","electricity","Jhapa","Birtamod Municipality","5","26.631","87.9921","exact","Transformer failure cutting power to Birtamod ward 5","The distribution transformer near the market burst, cutting power to ~400 households for 6 hours. Shops and a small clinic are affected.","71","65","NEA Jhapa Branch","2026-06-17T09:00:00.000Z","2026-06-18T09:00:00.000Z","electricity","0.94","auto","/assets/img/report-streetlight.jpg"
+
+[news]
+id,headline_en,summary_en,source_en,source_url,published_at,location_en,category,related_report_id
+"N1","None of Nepal's three major China trade points fully operational","Major Nepal–China trade routes were not fully operational; landslides continued to affect the Tatopani route.","The Kathmandu Post","https://kathmandupost.com","2026-07-28T08:30:00+05:45","Tatopani / Transport & Trade","transport","CF-1014"
+"N2","Floods and landslides disrupt traffic on BP, Kanti, Araniko and Mechi highways","Floods and landslides disrupted traffic on the BP, Kanti, Araniko, Mechi and other highways.","OnlineKhabar English","https://english.onlinekhabar.com","2026-07-26T10:15:00+05:45","Multiple provinces / Roads","roads",""
+"N3","Floods put Dolakha settlements at risk, wash away Pushpalal Highway section","River erosion threatened settlements and flood damage cut a key road connection.","The Kathmandu Post","https://kathmandupost.com","2026-07-23T14:00:00+05:45","Dolakha / Flood risk","flood",""
+"N4","Taudaha people worry over Bagmati River erosion","Bagmati River erosion put nearby homes and the Taudaha area at increasing risk.","OnlineKhabar English / RSS","https://english.onlinekhabar.com","2026-07-15T09:45:00+05:45","Taudaha, Kirtipur / Erosion","environment","CF-1026"
+"N5","Drinking water supply from Melamchi to Kathmandu suspended","Melamchi water supply was temporarily suspended after high turbidity at the source.","OnlineKhabar English / RSS","https://english.onlinekhabar.com","2026-07-03T11:30:00+05:45","Kathmandu Valley / Water","water",""
+
+[impact_stories]
+id,report_id,status,title_en,location_en,unit_en,resolved_at,people_served,time_to_resolve_en,verification_official,verification_community,source_en,before_en,after_en
+"IS-001","CF-1050","verified","Dumre–Beshisahar road safe again after landslide-control works","Udipur, Dumre–Beshisahar road","DoR — Tanahun Division","2026-07-12","12000","55 days","true","true","Nepal News, 12 Jul 2026","Recurring landslide risk and route diversions at Udipur on the Dumre–Beshisahar road caused long delays and safety hazards.","Landslide-control structures, retaining works, road surfacing and slope treatment enabled smoother monsoon travel."
+"IS-002","CF-1051","verified","Lift irrigation restored in Uttargaya, Rasuwa","Uttargaya, Rasuwa","Agriculture Knowledge Center, Rasuwa","2026-06-26","3400","55 days","true","true","Nepal News, 26 Jun 2026","Flood damage interrupted irrigation services in Uttargaya, Rasuwa; damaged infrastructure became unusable.","Lift irrigation restored water to farmland after damaged infrastructure was rebuilt."
+"IS-003","CF-1052","verified","Kaligandaki Corridor reopened after eight hours","Kaligandaki Corridor, Baglung","DoR — Baglung Division","2026-07-13","8500","8 hours","true","true","Nepal News, 13 Jul 2026","A landslide blocked the Kaligandaki Corridor in Baglung, stopping all traffic.","Debris-clearing equipment reopened the route after approximately eight hours."
+
+[profiles]
+id,name_en,email,role,verified,district,ward,level,points,ncrs_verified,ncrs_volunteer,ncrs_endorsements,ncrs_accuracy,ncrs_resolution,ncrs_participation
+"u-citizen-001","Sita Sharma","demo.citizen@civicflow.local","citizen","true","Kathmandu","15","himal","1240","86","64","78","92","70","88"
+
+[badges]
+id,category,icon,name_en,name_np,purpose_en,points_pahad,points_himal,points_sagarmatha,points_rastriya_gaurav,kind
+"nation-builder","community","flag","Nation Builder","राष्ट्र निर्माता","Outstanding long-term contribution to Nepal","10","30","80","180","core"
+"peoples-voice","community","megaphone","People's Voice","जनताको आवाज","Constructive civic issues, feedback and advocacy","5","15","40","100","core"
+"community-leader","community","users","Community Leader","सामुदायिक नेता","Organising community initiatives and volunteers","8","24","60","150","core"
+"peace-ambassador","community","dove","Peace Ambassador","शान्ति राजदूत","Peace, harmony and social unity","6","18","48","120","core"
+"ward-champion","community","map-pin","Ward Champion","वडा च्याम्पियन","High-impact activity within a local ward","6","18","48","120","core"
+"civic-mentor","community","compass","Civic Mentor","नागरिक मार्गदर्शक","Guidance and encouragement for new participants","5","15","40","100","core"
+"peoples-choice","community","award","People's Choice","जनताको रोजाइ","Community-trusted and highly appreciated contribution","7","20","50","130","core"
+"heritage-guardian","community","temple","Heritage Guardian","सम्पदा संरक्षक","Protection of cultural heritage and historic sites","7","20","50","130","core"
+"integrity-guardian","integrity","shield","Integrity Guardian","इमानदारी संरक्षक","Honesty, accountable reporting and integrity","10","30","80","180","core"
+"transparency-champion","integrity","eye","Transparency Champion","पारदर्शिता च्याम्पियन","Open government and public accountability","7","20","50","130","core"
+"data-contributor","integrity","database","Data Contributor","तथ्याङ्क योगदानकर्ता","Accurate, useful and high-quality civic information","5","15","40","100","core"
+"fact-verifier","integrity","check","Fact Verifier","तथ्य प्रमाणक","Verification of evidence, truth and accuracy","6","18","48","120","core"
+"sustainable-citizen","integrity","leaf","Sustainable Citizen","दिगो नागरिक","Sustainable and eco-friendly civic action","5","15","40","100","core"
+"education-advocate","integrity","book","Education Advocate","शिक्षा अभियन्ता","Support for schools, libraries and learning","6","18","48","120","core"
+"environment-protector","sector","tree","Environment Protector","वातावरण संरक्षक","Nature protection, tree planting and conservation","7","20","50","130","core"
+"water-guardian","sector","droplet","Water Guardian","पानी संरक्षक","Water resources, leaks, waste and supply monitoring","6","18","48","120","core"
+"infrastructure-watch","sector","road","Infrastructure Watch","पूर्वाधार निगरानी","Damaged public infrastructure and hazard reporting","6","18","48","120","core"
+"road-safety-champion","sector","traffic","Road Safety Champion","सडक सुरक्षा च्याम्पियन","Road safety awareness and responsible behaviour","6","18","48","120","core"
+"health-hero","sector","cross","Health Hero","स्वास्थ्य नायक","Health camps, blood donation and public wellness","8","24","60","150","core"
+"disaster-responder","sector","bolt","Disaster Responder","विपद् उत्तरदाता","Support during disasters and emergencies","10","30","80","180","core"
+"sagarmatha-award","prestige","mountain","Sagarmatha Award","सगरमाथा पुरस्कार","The highest recognition for sustained civic excellence","","","","","prestige"
+"rhino-guardian","prestige","rhino","One-Horned Rhino Guardian","एकसिंगे गैंडा संरक्षक","Outstanding conservation work protecting Chitwan's rhinos","","","","","prestige"
+"lali-gurans","prestige","flower","Lali Gurans Award","लाली गुराँस पुरस्कार","Celebrating beautiful, selfless community action","","","","","prestige"
+"buddha-peace","prestige","lotus","Buddha Peace Medal","बुद्ध शान्ति पदक","Promoting peace, dialogue and reconciliation","","","","","prestige"
+"heritage-icon","prestige","stupa","Heritage Icon","सम्पदा आइकन","Preserving Nepal's living heritage for future generations","","","","","prestige"
+"flag-bearer","prestige","flag-nepal","National Flag Bearer","राष्ट्रिय झण्डा वाहक","Representing Nepal with pride on the national stage","","","","","prestige"
+
+[badge_levels]
+id,name_en,name_np,label_en,label_np,min_points,color
+"pahad","Pahad","पहाड","Beginner","सुरुवात","0","#8D6E63"
+"himal","Himal","हिमाल","Active","सक्रिय","25","#1976D2"
+"sagarmatha","Sagarmatha","सगरमाथा","Elite","उत्कृष्ट","75","#F57F17"
+"rastriya-gaurav","Rastriya Gaurav","राष्ट्रिय गौरव","Iconic","प्रतिष्ठित","150","#2E7D32"
+
+[ncrs_factors]
+id,name_en,name_np,weight,icon
+"verified","Verified Reports","प्रमाणित रिपोर्टहरू","0.25","clipboard"
+"volunteer","Volunteer Hours","स्वयंसेवा घण्टा","0.15","clock"
+"endorsements","Community Endorsements","सामुदायिक समर्थन","0.15","thumbs"
+"accuracy","Accuracy & Quality","शुद्धता र गुणस्तर","0.2","check"
+"resolution","Issue-Resolution Impact","समाधान प्रभाव","0.15","flag"
+"participation","Participation","सहभागिता","0.1","users"
+
+[hospitals]
+id,name_en,district,address_en,phone,emergency_24_7,icu_available,beds,services
+"H1","Kathmandu Model Hospital","Kathmandu","Exhibition Road, Kathmandu","+977-1-4228109","true","true","120","Emergency;ICU;Surgery;Maternity"
+"H2","Bir Hospital (NAMS)","Kathmandu","Kantipath, Kathmandu","+977-1-4221119","true","true","450","Emergency;ICU;Surgery;Cardiology"
+"H3","Patan Hospital","Lalitpur","Lagankhel, Lalitpur","+977-1-5522295","true","true","250","Emergency;ICU;Maternity;Paediatrics"
+"H4","Manipal Teaching Hospital","Kaski","Phulbari, Pokhara","+977-61-526416","true","true","700","Emergency;ICU;Cardiology;Oncology"
+"H5","Charak Memorial Hospital","Kaski","Pardi, Pokhara","+977-61-462119","true","false","100","Emergency;General;Maternity"
+"H6","B&C Medical College Teaching Hospital","Jhapa","Birtamod, Jhapa","+977-23-546050","true","true","650","Emergency;ICU;Surgery;Paediatrics"
+
+[emergency_contacts]
+id,name_en,number,note_en
+"police","Police","100","Emergency police assistance"
+"ambulance","Ambulance","102","National ambulance service"
+"fire","Fire Brigade","101","Fire & rescue"
+"women","Women Helpline","1145","Women safety & support"
+"child","Child Helpline","1098","Children in need of care"
+
+[blood_banks]
+id,name_en,address_en,phone,hours_en
+"BB1","Nepal Red Cross Blood Bank — Kathmandu","Kalimati, Kathmandu","+977-1-4271964","24/7"
+"BB2","Pokhara Blood Bank (RCTS)","Bagar, Pokhara","+977-61-464644","7 AM – 7 PM"
+"BB3","Birtamod Blood Bank","Birtamod-5, Jhapa","+977-23-546261","8 AM – 6 PM"
